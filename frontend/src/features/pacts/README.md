@@ -2,6 +2,12 @@
 
 Primary module: `frontend/src/features/pacts/`.
 
+> Routing and durable pact URLs (PACT-098 / #441) live in the same module:
+> [`routing.ts`](./routing.ts), [`routeFixtures.ts`](./routeFixtures.ts),
+> [`PactRoutePage.tsx`](./PactRoutePage.tsx). See
+> [`docs/payment-pacts/routing.md`](../../../docs/payment-pacts/routing.md) for
+> the route table, access rules and interface assumptions.
+
 ## User workflow
 
 1. Connect a wallet. The panel is **wallet-disconnected** until a seller address is available.

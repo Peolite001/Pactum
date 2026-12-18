@@ -7,7 +7,7 @@ import './index.css';
 if (typeof window !== 'undefined') {
   (window as any).Buffer = Buffer;
 }
-import App from './App.tsx';
+import AppRouter from './router/AppRouter.tsx';
 import { queryClient } from './lib/queryClient';
 import { WalletProvider } from './context/WalletContext';
 import { ThemeProvider } from './context/ThemeContext';
@@ -32,7 +32,7 @@ createRoot(document.getElementById('root')!).render(
         <WalletProvider>
           <ThemeProvider>
             <IndexerModeProvider>
-              <App />
+              <AppRouter />
             </IndexerModeProvider>
           </ThemeProvider>
         </WalletProvider>
