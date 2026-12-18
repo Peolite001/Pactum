@@ -1,0 +1,273 @@
+.pact-route {
+  min-height: 100vh;
+  box-sizing: border-box;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  display: grid;
+  gap: 18px;
+  align-content: start;
+  color: var(--text-primary, #0f172a);
+  background: var(--bg, #f8fafc);
+}
+
+.pact-route-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.pact-route-back {
+  border: 1px solid var(--border, #cbd5e1);
+  background: var(--surface, #ffffff);
+  color: inherit;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pact-route-heading {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.pact-route-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary, #475569);
+}
+
+.pact-route-title {
+  margin: 2px 0 0;
+  font-size: clamp(22px, 4vw, 30px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.pact-route-flag {
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.pact-route-card,
+.pact-route-state,
+.pact-route-alert,
+.pact-route-banner {
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pact-route-alert {
+  border-color: #fca5a5;
+  background: #fef2f2;
+}
+
+.pact-route-banner {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  border-color: #fcd34d;
+  background: #fffbeb;
+}
+
+.pact-route-card h2,
+.pact-route-state p,
+.pact-route-alert p,
+.pact-route-banner p {
+  margin: 0;
+}
+
+.pact-route-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pact-route-chip {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.pact-route-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 10px;
+}
+
+.pact-route-row {
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 10px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+
+.pact-route-row dt {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary, #475569);
+}
+
+.pact-route-row dd {
+  margin: 4px 0 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.pact-route-next {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.pact-route-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary, #475569);
+}
+
+.pact-route-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+}
+
+.pact-route-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pact-route-btn {
+  border: 1px solid var(--border, #cbd5e1);
+  background: var(--surface, #ffffff);
+  color: inherit;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pact-route-btn.primary {
+  border-color: #1e1b4b;
+  background: #1e1b4b;
+  color: #ffffff;
+}
+
+.pact-route-btn:focus-visible,
+.pact-route-back:focus-visible,
+.pact-route-input:focus-visible {
+  outline: 3px solid #6366f1;
+  outline-offset: 2px;
+}
+
+.pact-route-form {
+  display: grid;
+  gap: 10px;
+}
+
+.pact-route-label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pact-route-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pact-route-input {
+  flex: 1 1 240px;
+  min-width: 0;
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background: var(--surface, #ffffff);
+  color: inherit;
+}
+
+.pact-route-error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pact-route-state {
+  justify-items: start;
+}
+
+.pact-route-spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid #c7d2fe;
+  border-top-color: #4338ca;
+  animation: pact-route-spin 0.8s linear infinite;
+}
+
+@keyframes pact-route-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.pact-route-footer {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary, #475569);
+}
+
+.pact-route-footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .pact-route {
+    padding: 16px 12px 32px;
+  }
+
+  .pact-route-banner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pact-route-btn {
+    width: 100%;
+  }
+
+  .pact-route-flag {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pact-route-spinner {
+    animation: none;
+  }
+}
